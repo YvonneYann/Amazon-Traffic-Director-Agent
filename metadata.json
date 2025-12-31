@@ -1,0 +1,5 @@
+{
+  "name": "Amazon Traffic Director Agent",
+  "description": "A MARS-model based intelligent agent for Amazon traffic auditing, featuring automated data cleansing, hard logic calculation, and strategic AI reasoning.",
+  "requestFramePermissions": []
+}
